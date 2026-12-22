@@ -1,0 +1,249 @@
+{
+  "model": "STATE",
+  "environments": [
+    "K562"
+  ],
+  "delta": 0.0139,
+  "rho": 0.75,
+  "rho_role": "main",
+  "alpha": 0.0125,
+  "multiplicity_scope": "pointwise only; no global FWER claim",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "per_environment": {
+    "K562": {
+      "primary": {
+        "n_targets": 404,
+        "comparators": {
+          "identity": 0.0,
+          "mean_shift": 0.229136,
+          "pseudobulk_delta": 0.229093,
+          "ridge": 0.229588,
+          "expression_magnitude": 0.153596,
+          "cell_cycle": 0.0226,
+          "A1": 0.229093,
+          "A3": 0.26391,
+          "gap": 0.034816,
+          "A2": 0.199684
+        },
+        "model_macro": {
+          "1": 0.007054,
+          "2": 0.032253,
+          "3": 0.026469,
+          "4": 0.064609,
+          "5": 0.048824,
+          "6": 0.029618,
+          "7": 0.06298,
+          "8": 0.021233,
+          "9": 0.090813,
+          "10": 0.065736
+        },
+        "a2_choice_counts": {
+          "identity": 15,
+          "mean_shift": 24,
+          "pseudobulk_delta": 141,
+          "ridge": 149,
+          "expression_magnitude": 55,
+          "cell_cycle": 20
+        }
+      },
+      "robust": {
+        "n_targets": 404,
+        "comparators": {
+          "identity": 0.0,
+          "mean_shift": 0.229136,
+          "pseudobulk_delta": 0.229093,
+          "ridge": 0.229588,
+          "expression_magnitude": 0.153596,
+          "cell_cycle": 0.0226,
+          "A1": 0.229093,
+          "A3": 0.26391,
+          "gap": 0.034816,
+          "A2": 0.199684
+        },
+        "model_macro": {
+          "1": 0.007054,
+          "2": 0.032253,
+          "3": 0.026469,
+          "4": 0.064609,
+          "5": 0.048824,
+          "6": 0.029618,
+          "7": 0.06298,
+          "8": 0.021233,
+          "9": 0.090813,
+          "10": 0.065736
+        },
+        "a2_choice_counts": {
+          "identity": 15,
+          "mean_shift": 24,
+          "pseudobulk_delta": 141,
+          "ridge": 149,
+          "expression_magnitude": 55,
+          "cell_cycle": 20
+        }
+      },
+      "n_test_targets": 404,
+      "n_excluded": 0,
+      "excluded_targets": []
+    }
+  },
+  "arms": {
+    "primary": {
+      "A1": {
+        "W": {
+          "1": -0.222039,
+          "2": -0.19684,
+          "3": -0.202624,
+          "4": -0.164484,
+          "5": -0.180269,
+          "6": -0.199475,
+          "7": -0.166113,
+          "8": -0.20786,
+          "9": -0.13828,
+          "10": -0.163357
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A3": {
+        "W": {
+          "1": -0.256856,
+          "2": -0.231657,
+          "3": -0.237441,
+          "4": -0.199301,
+          "5": -0.215086,
+          "6": -0.234292,
+          "7": -0.20093,
+          "8": -0.242677,
+          "9": -0.173097,
+          "10": -0.198174
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A2": {
+        "W": {
+          "1": -0.19263,
+          "2": -0.167431,
+          "3": -0.173215,
+          "4": -0.135075,
+          "5": -0.15086,
+          "6": -0.170066,
+          "7": -0.136704,
+          "8": -0.178451,
+          "9": -0.108871,
+          "10": -0.133948
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "authority_gap_per_env": {
+        "K562": 0.034816
+      }
+    },
+    "robust": {
+      "A1": {
+        "W": {
+          "1": -0.222039,
+          "2": -0.19684,
+          "3": -0.202624,
+          "4": -0.164484,
+          "5": -0.180269,
+          "6": -0.199475,
+          "7": -0.166113,
+          "8": -0.20786,
+          "9": -0.13828,
+          "10": -0.163357
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A3": {
+        "W": {
+          "1": -0.256856,
+          "2": -0.231657,
+          "3": -0.237441,
+          "4": -0.199301,
+          "5": -0.215086,
+          "6": -0.234292,
+          "7": -0.20093,
+          "8": -0.242677,
+          "9": -0.173097,
+          "10": -0.198174
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A2": {
+        "W": {
+          "1": -0.19263,
+          "2": -0.167431,
+          "3": -0.173215,
+          "4": -0.135075,
+          "5": -0.15086,
+          "6": -0.170066,
+          "7": -0.136704,
+          "8": -0.178451,
+          "9": -0.108871,
+          "10": -0.133948
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "authority_gap_per_env": {
+        "K562": 0.034816
+      }
+    }
+  },
+  "final": {
+    "A1": {
+      "verdict": "refuted",
+      "primary_verdict": "refuted",
+      "robust_verdict": "refuted",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    },
+    "A3": {
+      "verdict": "refuted",
+      "primary_verdict": "refuted",
+      "robust_verdict": "refuted",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    },
+    "A2": {
+      "verdict": "refuted",
+      "primary_verdict": "refuted",
+      "robust_verdict": "refuted",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    }
+  }
+}

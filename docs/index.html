@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FalsifyVC: Error-Controlled Reliability Testing of Virtual Cell Models across Comparator Authorities</title>
+  <meta name="description" content="Explore how comparator choice changes reliability verdicts for virtual cell models across four perturbation screens.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="cell" viewBox="0 0 32 32">
+    <path fill="#e8eef7" stroke="#4c72b0" stroke-width="2" d="M2 16C2 6 10 2 17 3S31 10 29 19 18 31 11 28 2 23 2 16Z"/>
+    <circle cx="12" cy="13" r="5" fill="#8172b3"/><circle cx="21" cy="10" r="2" fill="#da8bc3"/>
+    <path d="m14 21 4 4 10-12" stroke="#355989" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="github" viewBox="0 0 24 24">
+    <path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.24.79-.55v-2.13c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15v3.14c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/>
+  </symbol>
+  <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M8 12h8M8 16h6"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z" fill="currentColor"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H3V3h13v2"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7-8 8M3 14v7h7m-7 0 8-8"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#cell"/></svg>FalsifyVC</a>
+    <nav aria-label="Page sections">
+      <a href="#paradox">Paradox</a><a href="#video">Video</a><a href="#explorer">Explorer</a>
+      <a href="#authorities">Authorities</a><a href="#results">Results</a><a href="#figures">Figures</a><a href="#citation">BibTeX</a>
+    </nav>
+    <a class="btn small" href="https://github.com/gxCaesar/FalsifyVC"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <span class="venue">Accepted at ICLR 2027</span>
+      <h1><span>FalsifyVC:</span> Error-Controlled Reliability Testing of Virtual Cell Models across Comparator Authorities</h1>
+      <p class="authors">
+        <span>Guanxing Chen<sup>1,*</sup>,</span> <span>Yuanyuan Fang<sup>1</sup>,</span>
+        <span>Yukun Gao<sup>1</sup>,</span> <span>Haohuai He<sup>2</sup>,</span>
+        <span>Zhenchao Tang<sup>3</sup>,</span> <span>Lei Wang<sup>4</sup>,</span>
+        <span>Yu-An Huang<sup>5,*</sup>,</span> <span>Zhi-An Huang<sup>1,*</sup></span>
+      </p>
+      <details>
+        <summary>Affiliations and correspondence</summary>
+        <ol>
+          <li>City University of Hong Kong (Dongguan), Dongguan, China</li>
+          <li>The Hong Kong Polytechnic University, Hong Kong SAR, China</li>
+          <li>Tencent, Shenzhen, China</li>
+          <li>China University of Mining and Technology, Xuzhou, China</li>
+          <li>Northwestern Polytechnical University, Xi'an, China</li>
+        </ol>
+        <p>* Corresponding authors: <a href="mailto:guanxing.chen@cityu-dg.edu.cn">guanxing.chen@cityu-dg.edu.cn</a>,
+          <a href="mailto:yuanhuang@nwpu.edu.cn">yuanhuang@nwpu.edu.cn</a>, <a href="mailto:huang.za@cityu-dg.edu.cn">huang.za@cityu-dg.edu.cn</a></p>
+      </details>
+      <div class="actions">
+        <a class="btn primary" href="assets/FalsifyVC_ICLR2027.pdf"><svg aria-hidden="true"><use href="#pdf"/></svg>Paper PDF</a>
+        <a class="btn" href="https://github.com/gxCaesar/FalsifyVC"><svg aria-hidden="true"><use href="#github"/></svg>Code &amp; Reproducibility</a>
+        <a class="btn" href="#citation"><svg aria-hidden="true"><use href="#copy"/></svg>BibTeX</a>
+        <a class="btn" href="#video"><svg aria-hidden="true"><use href="#play"/></svg>Watch Overview Video</a>
+        <a class="btn accent" href="#explorer"><svg aria-hidden="true"><use href="#sliders"/></svg>Interactive Explorer</a>
+      </div>
+    </div>
+    <div class="teaser">
+      <video id="preview" aria-label="Silent preview of the K562 comparison" autoplay muted loop playsinline poster="assets/falsifyvc_poster.png" src="assets/falsifyvc_teaser.mp4"></video>
+      <div class="row">
+        <a href="#video"><svg aria-hidden="true"><use href="#play"/></svg>Full narrated overview</a>
+        <button id="pause" class="text-btn">Pause preview</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap stats" id="paradox" aria-label="Key findings">
+    <article><strong><span class="purple">30/30</span> vs <span class="blue">0/30</span></strong>On raw K562 counts, the same linear model runs yield support against A2 and refutation against A1.</article>
+    <article><strong>ρ ≥ 0.355</strong>With zero successes, refutation starts at ρ ≈ 0.355 for 10 runs and 0.136 for 30 runs.</article>
+    <article><strong>94</strong>Verified model × screen × authority comparisons across four screens.</article>
+    <article><strong>30/30 → 1/30</strong>The Norman positive control loses support against the additive baseline.</article>
+  </section>
+
+  <section class="wrap section" id="video">
+    <span class="kicker">Video</span>
+    <h2>The comparator paradox</h2>
+    <p class="intro">How can the same 30 runs support one reliability claim and refute another?</p>
+    <div class="cinema">
+      <video id="overview" aria-label="FalsifyVC narrated overview" controls playsinline preload="metadata" poster="assets/falsifyvc_poster.png" src="assets/falsifyvc_overview.mp4">
+        <track kind="subtitles" src="assets/falsifyvc_overview.vtt" srclang="en" label="English" default>
+      </video>
+      <div class="chapters" aria-label="Video chapters">
+        <button data-frac="0">01 Paradox</button><button data-frac=".183">02 Authorities</button>
+        <button data-frac=".363">03 Exact Test</button><button data-frac=".569">04 Evidence</button>
+        <button data-frac=".829">05 Takeaway</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="explorer" tabindex="-1">
+    <div class="wrap section">
+      <span class="kicker">Interactive explorer</span>
+      <h2>Comparator authority and reliability</h2>
+      <p class="intro">Choose a comparison, then vary the required success probability ρ and the margin δ. A run counts only when its excess W<sub>r</sub> strictly exceeds δ.</p>
+      <div id="loading" role="status">Loading comparisons…</div>
+      <noscript>Enable JavaScript to explore the run scores.</noscript>
+      <div id="fallback" hidden>
+        <p>Unable to load the comparison data. When opening this page directly, choose <code>data/falsifyvc_explorer.json</code> below or serve the docs folder over local HTTP.</p>
+        <input type="file" id="local" accept=".json" aria-label="Choose the explorer JSON file">
+        <p id="file-error" role="alert"></p>
+      </div>
+      <div id="interactive" hidden>
+        <div id="presets" class="chips" aria-label="Examples">
+          <button data-id="Linear_K562_full_A2">K562 Flip: 30/30 vs 0/30</button>
+          <button data-id="DeSCOPE_K562_strong_fixed">DeSCOPE Coverage Split (9/12 vs 3/12)</button>
+          <button data-id="Norman_additive">Norman Positive Control (30/30 vs 1/30)</button>
+          <button data-id="GEARS_ref_K562_A1">GEARS Ref Fresh Splits (0/12)</button>
+          <button data-id="STATE_feat40k_K562_A1">STATE 40k (0/5)</button>
+          <button data-id="scGPT_Adamson_A1">scGPT Adamson (0/12)</button>
+        </div>
+        <div class="workbench">
+          <div class="filters">
+            <label>Group<select id="group"></select></label><label>Model<select id="model"></select></label>
+            <label>Screen<select id="screen"></select></label><label>Authority<select id="authority"></select></label>
+          </div>
+          <div class="controls">
+            <div>
+              <div class="row"><label for="rho">Reliability threshold ρ <output for="rho" id="prob">0.75</output></label>
+                <div id="quick" class="chips"><button>0.355</button><button>0.50</button><button>0.75</button></div>
+              </div>
+              <input type="range" id="rho" min="0.10" max="0.90" value="0.75" step="0.01">
+              <div class="row ends"><span>0.10</span><span>0.90</span></div>
+            </div>
+            <fieldset>
+              <legend>Margin δ</legend>
+              <div class="margins">
+                <label><input type="radio" name="delta" value="0.0139" checked>0.0139<small>Registered seed SD</small></label>
+                <label><input type="radio" name="delta" value="0.0346">0.0346<small>Sensitivity range</small></label>
+                <label><input type="radio" name="delta" value="0">0.0000<small>Zero margin</small></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="row verdict" aria-live="polite"><h3 id="selection"></h3><span id="decision"></span></div>
+          <div id="arms"></div>
+          <p class="fine" id="bound"></p>
+          <div class="analysis">
+            <figure>
+              <figcaption>Run excess W<sub>r</sub></figcaption>
+              <div class="key"><span>● Covered</span><span>○ Control-filled</span><span id="threshold"></span></div>
+              <div id="plot">
+                <svg id="chart" role="group" aria-label="Run excess by run index. Focus a row to inspect both scores."></svg>
+                <div id="tip" hidden></div>
+              </div>
+            </figure>
+            <aside><h3>All comparators</h3><p class="fine">Covered and control-filled counts</p><div id="peers"></div></aside>
+          </div>
+          <details>
+            <summary>How to read the verdict</summary>
+            <p>Covered scores use targets with predictions. The filled arm uses control predictions for missing targets. For X ∼ Binomial(R, ρ), support requires P(X ≥ K) ≤ 0.0125 and refutation requires P(X ≤ K) ≤ 0.0125. Otherwise the evidence is inconclusive. The two arms must agree for a decisive verdict.</p>
+            <p>These pointwise tests assume independent runs under the specified recipe. Exploring different thresholds does not provide simultaneous error control. Examples and table rows restore the default thresholds.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="authorities" class="wrap section">
+    <span class="kicker">Comparator design</span>
+    <h2>Three unordered authorities</h2>
+    <p class="intro">Authority specifies what a comparator can see and how it chooses a prediction. More flexibility alone does not guarantee a higher score.</p>
+    <div class="three">
+      <article><b class="a1">A1</b><h3>Fixed</h3><p>Choose one baseline in advance or select it on training data. Apply the same rule to every held-out target.</p><span class="deploy">Deployable</span></article>
+      <article><b class="a2">A2</b><h3>Cross-fit Selector</h3><p>Learn a selection rule from out-of-fold training scores. Use available target features to choose a baseline before seeing its outcome.</p><span class="deploy">Deployable</span></article>
+      <article><b class="a3">A3</b><h3>Oracle-Max Envelope</h3><p>Use held-out outcomes to pick the highest-scoring baseline for each target. This choice requires access to the answer.</p><span>Diagnostic only</span></article>
+    </div>
+    <div class="equations">
+      <div>V(f, c, e) = s(f, e) − s(c, e)<small>Score excess in environment e</small></div>
+      <div>W<sub>r</sub>(c) = min<sub>e</sub> V(f<sub>r</sub>, c, e)<small>Smallest excess in run r</small></div>
+      <div>K(c) = ∑<sub>r</sub> 𝟙{W<sub>r</sub>(c) &gt; δ}<small>Runs clearing the margin</small></div>
+    </div>
+  </section>
+
+  <section id="results" class="wrap section">
+    <span class="kicker">Evidence</span>
+    <h2>Headline results</h2>
+    <p class="intro">Each row uses δ = 0.0139 and ρ = 0.75. Select a row to inspect the underlying runs.</p>
+    <a id="data-link" href="#explorer">Load data in the explorer</a>
+    <div id="matrix" hidden>
+      <div class="row">
+        <div class="chips" id="categories"><button aria-pressed="true">All</button><button>Contrast</button><button>Main Campaign</button><button>Follow-up</button><button>Post-hoc</button><button>Positive Control</button></div>
+        <input id="search" type="search" aria-label="Search comparisons" placeholder="Search comparisons">
+      </div>
+      <p class="fine" role="status" id="count"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Comparison results">
+        <table>
+          <thead><tr><th>Model</th><th>Screen</th><th>Authority</th><th>Covered</th><th>Filled</th><th>Verdict</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="figures" class="wrap section">
+    <span class="kicker">Figures</span>
+    <h2>Evidence from the paper</h2>
+    <div class="three gallery">
+      <button><img loading="lazy" src="assets/fig1.png" alt="Comparator selection and run-level inference"><strong>Figure 1</strong>How FalsifyVC tests a fixed set of predictions.<svg aria-hidden="true"><use href="#expand"/></svg></button>
+      <button><img loading="lazy" src="assets/fig2.png" alt="Run excess and counts by authority"><strong>Figure 2</strong>Run scores and verdicts across screens and comparators.<svg aria-hidden="true"><use href="#expand"/></svg></button>
+      <button><img loading="lazy" src="assets/fig3.png" alt="Per-target GEARS scores, comparator choices and headroom"><strong>Figure 3</strong>Which baselines the selector and oracle choose on K562.<svg aria-hidden="true"><use href="#expand"/></svg></button>
+    </div>
+    <dialog id="lightbox" aria-label="Enlarged paper figure">
+      <form method="dialog"><button class="btn small">Close</button></form>
+      <img id="large" alt="">
+    </dialog>
+  </section>
+
+  <section class="wrap section" id="scope">
+    <h2>Scope and limitations</h2>
+    <div class="stats">
+      <article><h3>Screens and recipes</h3>Reliability applies to the tested screens, splits and training recipes. Runs do not replicate biological samples.</article>
+      <article><h3>Margin calibration</h3>The registered δ reflects variation across seeds. Biological utility requires separate evidence.</article>
+      <article><h3>Comparator choice</h3>A verdict is specific to a selection rule and baseline family. A weak selector can be easier to beat than a fixed baseline.</article>
+      <article><h3>Public code</h3>The de-anonymized release replays analyses from saved scores. It excludes raw matrices, trained weights and prediction profiles.</article>
+    </div>
+  </section>
+
+  <section id="citation" class="wrap section">
+    <div class="row"><h2>BibTeX</h2><button class="btn" id="copy-btn"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+    <pre><code id="bib">@inproceedings{chen2027falsifyvc,
+  title     = {FalsifyVC: Error-Controlled Reliability Testing of Virtual Cell Models across Comparator Authorities},
+  author    = {Chen, Guanxing and Fang, Yuanyuan and Gao, Yukun and He, Haohuai and Tang, Zhenchao and Wang, Lei and Huang, Yu-An and Huang, Zhi-An},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</code></pre>
+  </section>
+</main>
+<footer><div class="wrap row"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#cell"/></svg>FalsifyVC</a><a href="https://github.com/gxCaesar/FalsifyVC">View on GitHub ↗</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,254 @@
+{
+  "model": "GEARS",
+  "environments": [
+    "RPE1"
+  ],
+  "delta": 0.0139,
+  "rho": 0.75,
+  "rho_role": "main",
+  "alpha": 0.0125,
+  "multiplicity_scope": "pointwise only; no global FWER claim",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "per_environment": {
+    "RPE1": {
+      "primary": {
+        "n_targets": 437,
+        "comparators": {
+          "identity": 0.0,
+          "mean_shift": 0.393179,
+          "pseudobulk_delta": 0.393138,
+          "ridge": 0.398716,
+          "expression_magnitude": 0.182327,
+          "cell_cycle": 0.031909,
+          "A1": 0.393138,
+          "A3": 0.509316,
+          "gap": 0.116178,
+          "A2": 0.350801
+        },
+        "model_macro": {
+          "1": 0.368243,
+          "2": 0.368415,
+          "3": 0.360532,
+          "4": 0.374262,
+          "5": 0.362819,
+          "6": 0.367716,
+          "7": 0.368035,
+          "8": 0.358505,
+          "9": 0.366604,
+          "10": 0.363258
+        },
+        "a2_choice_counts": {
+          "identity": 0,
+          "mean_shift": 57,
+          "pseudobulk_delta": 52,
+          "ridge": 255,
+          "expression_magnitude": 63,
+          "cell_cycle": 10
+        }
+      },
+      "robust": {
+        "n_targets": 441,
+        "comparators": {
+          "identity": 0.0,
+          "mean_shift": 0.388902,
+          "pseudobulk_delta": 0.38886,
+          "ridge": 0.394436,
+          "expression_magnitude": 0.177355,
+          "cell_cycle": 0.031597,
+          "A1": 0.38886,
+          "A3": 0.506782,
+          "gap": 0.117922,
+          "A2": 0.346973
+        },
+        "model_macro": {
+          "1": 0.364902,
+          "2": 0.365073,
+          "3": 0.357262,
+          "4": 0.370867,
+          "5": 0.359528,
+          "6": 0.364381,
+          "7": 0.364697,
+          "8": 0.355254,
+          "9": 0.363279,
+          "10": 0.359963
+        },
+        "a2_choice_counts": {
+          "identity": 0,
+          "mean_shift": 57,
+          "pseudobulk_delta": 55,
+          "ridge": 256,
+          "expression_magnitude": 63,
+          "cell_cycle": 10
+        }
+      },
+      "n_test_targets": 441,
+      "n_excluded": 4,
+      "excluded_targets": [
+        "FAM102B",
+        "FAM229A",
+        "OR4F4",
+        "SEM1"
+      ]
+    }
+  },
+  "arms": {
+    "primary": {
+      "A1": {
+        "W": {
+          "1": -0.024895,
+          "2": -0.024723,
+          "3": -0.032606,
+          "4": -0.018876,
+          "5": -0.030319,
+          "6": -0.025422,
+          "7": -0.025103,
+          "8": -0.034633,
+          "9": -0.026534,
+          "10": -0.02988
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A3": {
+        "W": {
+          "1": -0.141073,
+          "2": -0.140901,
+          "3": -0.148784,
+          "4": -0.135054,
+          "5": -0.146497,
+          "6": -0.1416,
+          "7": -0.141281,
+          "8": -0.150811,
+          "9": -0.142712,
+          "10": -0.146058
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A2": {
+        "W": {
+          "1": 0.017442,
+          "2": 0.017614,
+          "3": 0.009731,
+          "4": 0.023461,
+          "5": 0.012018,
+          "6": 0.016915,
+          "7": 0.017234,
+          "8": 0.007704,
+          "9": 0.015803,
+          "10": 0.012457
+        },
+        "K": 6,
+        "R": 10,
+        "verdict": "inconclusive",
+        "p_supported": 0.9218730926513672,
+        "p_refuted": 0.22412490844726562
+      },
+      "authority_gap_per_env": {
+        "RPE1": 0.116178
+      }
+    },
+    "robust": {
+      "A1": {
+        "W": {
+          "1": -0.023958,
+          "2": -0.023787,
+          "3": -0.031598,
+          "4": -0.017993,
+          "5": -0.029332,
+          "6": -0.024479,
+          "7": -0.024163,
+          "8": -0.033606,
+          "9": -0.025581,
+          "10": -0.028897
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A3": {
+        "W": {
+          "1": -0.14188,
+          "2": -0.141709,
+          "3": -0.14952,
+          "4": -0.135915,
+          "5": -0.147254,
+          "6": -0.142401,
+          "7": -0.142085,
+          "8": -0.151528,
+          "9": -0.143503,
+          "10": -0.146819
+        },
+        "K": 0,
+        "R": 10,
+        "verdict": "refuted",
+        "p_supported": 1.0,
+        "p_refuted": 9.5367431640625e-07
+      },
+      "A2": {
+        "W": {
+          "1": 0.017929,
+          "2": 0.0181,
+          "3": 0.010289,
+          "4": 0.023894,
+          "5": 0.012555,
+          "6": 0.017408,
+          "7": 0.017724,
+          "8": 0.008281,
+          "9": 0.016306,
+          "10": 0.01299
+        },
+        "K": 6,
+        "R": 10,
+        "verdict": "inconclusive",
+        "p_supported": 0.9218730926513672,
+        "p_refuted": 0.22412490844726562
+      },
+      "authority_gap_per_env": {
+        "RPE1": 0.117922
+      }
+    }
+  },
+  "final": {
+    "A1": {
+      "verdict": "refuted",
+      "primary_verdict": "refuted",
+      "robust_verdict": "refuted",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    },
+    "A3": {
+      "verdict": "refuted",
+      "primary_verdict": "refuted",
+      "robust_verdict": "refuted",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    },
+    "A2": {
+      "verdict": "inconclusive",
+      "primary_verdict": "inconclusive",
+      "robust_verdict": "inconclusive",
+      "arms_agree": true,
+      "rule": "Disagreeing arms are reported inconclusive; the more favourable arm is never adopted."
+    }
+  }
+}

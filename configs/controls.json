@@ -1,0 +1,57 @@
+{
+  "rank_sensitivity": {
+    "metric": "spearman_delta_all_genes",
+    "ties": "average ranks",
+    "constant_vector_score": 0.0,
+    "aggregation": "equal target mean, then paired training-run summaries",
+    "selection": "reuse the existing pdcorr training-only choices; do not retune selectors for the new metric",
+    "authorities": [
+      "A1",
+      "A2",
+      "strong_fixed",
+      "nested_guarded",
+      "A3"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pearson_replay_tolerance": 1e-06,
+    "inference": "descriptive signed excess only; no new margin, p value or reliability certificate",
+    "scope": "post-hoc sensitivity on previously accessed fixed screens; rank agreement is not effect-magnitude accuracy",
+    "outcome_policy": "retain every lane and both coverage arms; discordance narrows the headline to its registered metric"
+  },
+  "positive_control": {
+    "kind": "synthetic_expression_pipeline_validation",
+    "seed": 20260919,
+    "studies": 256,
+    "targets": 32,
+    "genes": 64,
+    "runs": [
+      10,
+      30
+    ],
+    "signal_amplitudes": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "noise_log_mean": -0.7,
+    "noise_log_sd": 0.8,
+    "rho": 0.75,
+    "delta": 0.0139,
+    "alpha": 0.0125,
+    "scope": "synthetic oracle diagnostics with known latent target signal; no learned predictor, biological calibration or empirical boundary-null error-rate claim",
+    "outcome_policy": "retain all signal amplitudes, null and failed-positive cases; report observed frequencies and synthetic-study denominators"
+  }
+}

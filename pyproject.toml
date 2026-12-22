@@ -1,0 +1,25 @@
+[project]
+name = "falsifyvc"
+version = "1.0.0"
+description = "FalsifyVC: Error-Controlled Reliability Testing of Virtual Cell Models across Comparator Authorities (ICLR 2027)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.24"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+realdata = [
+  "anndata>=0.10",
+  "scipy>=1.10"
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["code"]

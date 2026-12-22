@@ -1,0 +1,23 @@
+\begin{tabular}{lrrrrrl}
+\toprule
+Comparator & $K$ covered & $K$ filled & $\bar W$ & min $W$ & max $W$ & Verdict \\
+\midrule
+\multicolumn{7}{l}{K562, $R=10$} \\
+$A_1$ training-selected & 0/10 & 0/10 & $-0.210$ & $-0.258$ & $-0.154$ & refuted \\
+$A_1$ registered & 0/10 & 0/10 & $-0.209$ & $-0.258$ & $-0.154$ & refuted \\
+linear gene embedding & 0/10 & 0/10 & $-0.223$ & $-0.271$ & $-0.167$ & refuted \\
+$A_2$ selector & 0/10 & 0/10 & $-0.180$ & $-0.229$ & $-0.125$ & refuted \\
+nested selection & 0/10 & 0/10 & $-0.210$ & $-0.258$ & $-0.154$ & refuted \\
+$A_3$ envelope & 0/10 & 0/10 & $-0.244$ & $-0.293$ & $-0.189$ & refuted \\
+\multicolumn{7}{l}{Features minus one-hot, same seed: mean $-0.025$, range $-0.056$ to $+0.031$, $n=10$} \\
+\midrule
+\multicolumn{7}{l}{RPE1, $R=10$} \\
+$A_1$ training-selected & 0/10 & 0/10 & $-0.193$ & $-0.245$ & $-0.155$ & refuted \\
+$A_1$ registered & 0/10 & 0/10 & $-0.193$ & $-0.245$ & $-0.154$ & refuted \\
+linear gene embedding & 0/10 & 0/10 & $-0.195$ & $-0.247$ & $-0.156$ & refuted \\
+$A_2$ selector & 0/10 & 0/10 & $-0.183$ & $-0.236$ & $-0.145$ & refuted \\
+nested selection & 0/10 & 0/10 & $-0.193$ & $-0.245$ & $-0.155$ & refuted \\
+$A_3$ envelope & 0/10 & 0/10 & $-0.230$ & $-0.282$ & $-0.192$ & refuted \\
+\multicolumn{7}{l}{Features minus one-hot, same seed: mean $+0.003$, range $-0.031$ to $+0.037$, $n=10$} \\
+\bottomrule
+\end{tabular}

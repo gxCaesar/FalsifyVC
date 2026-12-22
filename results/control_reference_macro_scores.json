@@ -1,0 +1,6066 @@
+{
+  "status": "pass",
+  "source": "batch-stratified disjoint control-reference sensitivity, five partitions; per-run macro scores only",
+  "lanes": [
+    {
+      "model": "GEARS",
+      "environment": "K562",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.1841851330513053,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.184541195785482,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.1888254045264623,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.18214928972405828,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.1809844199719972,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.17966090000766413,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.15767407022412672,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.17046554366687675,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.18799563573063666,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.15537031559836875,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.17960723047894436,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.1750118119971133,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.18059102219902612,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.1790138262299415,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.17182514027954865,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.15368457735998325,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.135709398863379,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.14761526518855647,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.15912883057695246,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.13347469091057945,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.1681634825372476,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.16574524871801166,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.17027015793771846,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.1664288214155853,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.1634713353626306,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.1447820820158651,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.13735607825116952,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.14570377046537714,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.14383825853712665,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.13016943144740037,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.1618620835658017,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.1521885823752758,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.16059840985559412,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.16375628537047002,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.15069073618644008,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.147523635347286,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.12845109956522968,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.1394864379551474,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.15451736425284995,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.12824452523524799,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.15152062301261768,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.13753299261158033,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.14798892174591738,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.15558256175000804,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.13577223412556585,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.1607174874256846,
+            "comparators": {
+              "A1": 0.16490644186896217,
+              "A3": 0.24836359838000646,
+              "ridge": 0.1742712949636868
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.14972572976701176,
+            "comparators": {
+              "A1": 0.1940724094821514,
+              "A3": 0.5510712083838284,
+              "ridge": 0.20080185724730765
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.15812694338547867,
+            "comparators": {
+              "A1": 0.18474919109955357,
+              "A3": 0.34925427219493654,
+              "ridge": 0.19332388604380438
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.1619055972151873,
+            "comparators": {
+              "A1": 0.1481389437199235,
+              "A3": 0.22867348215002056,
+              "ridge": 0.15769162702516548
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.14519383316269682,
+            "comparators": {
+              "A1": 0.1906974155875369,
+              "A3": 0.5242288932321669,
+              "ridge": 0.19797155550882492
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.18412624597542998,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.18333360407742416,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.18868950530611694,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.18231648607703665,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.18038083807749644,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.1796132115284315,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.15653298130211188,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.17037508964667883,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.1881483609301334,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.1548301349523176,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.17955967484507987,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.17382780787269003,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.18047550511315458,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.1791887836311726,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.1712442298694351,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.15370118670908647,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.13462267793978183,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.14758137126360193,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.15935300826445334,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.13298870735533963,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.16814425301214966,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.16458418163140795,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.17018018754556302,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.16663492981883218,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.16291110268745995,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.14482072724453296,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.13626528138849364,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.14567460796300472,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.14410028417522117,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.12969162922746547,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.16185845156291034,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.15106107139348088,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.16053237943393903,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.16396900896194738,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.15016213865774516,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.14755549455285627,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.12738234472900414,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.13947266488968152,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.15475295646095508,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.1277714876346501,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.15154258868436288,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.13644175784207177,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.14795410292849415,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.15581551733064497,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.13528056358217017,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.16071668858155588,
+            "comparators": {
+              "A1": 0.16454450847490684,
+              "A3": 0.2481458505207253,
+              "ridge": 0.17379782606174438
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.14860431495503929,
+            "comparators": {
+              "A1": 0.19370255007285758,
+              "A3": 0.5501976652070366,
+              "ridge": 0.20027815508825997
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.15806703045508624,
+            "comparators": {
+              "A1": 0.18441396478312827,
+              "A3": 0.34885191478055516,
+              "ridge": 0.19286105611406368
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.16212290171794008,
+            "comparators": {
+              "A1": 0.14779340627636167,
+              "A3": 0.2287255182109114,
+              "ridge": 0.15725775040964265
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.14467884182960525,
+            "comparators": {
+              "A1": 0.19036873202616297,
+              "A3": 0.5234848065270373,
+              "ridge": 0.1975028685242859
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "STATE",
+      "environment": "K562",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.0035397058651432055,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.001965333672148923,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.006145933364158008,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.005848666544795169,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.00023057655815659486,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.028845304307229824,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.02961545740241059,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.029945628627118553,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.030183359325959183,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.028327406977443376,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.023017040947569765,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.02225393271815119,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.023968497567304105,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.024267866113297537,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.021325145310249705,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.0618534017510258,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.059524014815661136,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.061128985697760714,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.061325441981839486,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.0603663027521687,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.0455140131735597,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.04585754469948039,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.04578576964605697,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.04612435987275285,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.0449625486848093,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.027065895886727268,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.024814609919489878,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.028470408248162306,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.02756367748064851,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.02491773030739789,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.05968330465817286,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.06024997368142543,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.059420105392237244,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.05992904752910119,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.061211860457207605,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.017639718521891924,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.016888087237261457,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.018719645597579125,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.01990325567305176,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.014936839485153945,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.0863227819807009,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.0883905376184105,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.0865975271532289,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.08633956539069593,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.08721394844828537,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.06216019102046633,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.061361438715552545,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.061833374022320926,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.06288999633393462,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.06117573525746379,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.0035397058651432055,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.001965333672148923,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.006145933364158008,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.005848666544795169,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.00023057655815659486,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.028845304307229824,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.02961545740241059,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.029945628627118553,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.030183359325959183,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.028327406977443376,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.023017040947569765,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.02225393271815119,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.023968497567304105,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.024267866113297537,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.021325145310249705,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.0618534017510258,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.059524014815661136,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.061128985697760714,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.061325441981839486,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.0603663027521687,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.0455140131735597,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.04585754469948039,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.04578576964605697,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.04612435987275285,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.0449625486848093,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.027065895886727268,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.024814609919489878,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.028470408248162306,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.02756367748064851,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.02491773030739789,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.05968330465817286,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.06024997368142543,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.059420105392237244,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.05992904752910119,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.061211860457207605,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.017639718521891924,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.016888087237261457,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.018719645597579125,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.01990325567305176,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.014936839485153945,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.0863227819807009,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.0883905376184105,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.0865975271532289,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.08633956539069593,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.08721394844828537,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.06216019102046633,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.061361438715552545,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.061833374022320926,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.06288999633393462,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.06117573525746379,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "CPA",
+      "environment": "K562",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.013751306940312891,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.013466955295638468,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.01855917246507159,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.023149404348354635,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.009697389905886877,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": -0.01515558954782009,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": -0.017014131307501387,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": -0.010008899700105956,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": -0.006177254744872523,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": -0.022065298675341124,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.09568198506176227,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.09332159709008009,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.1008733963972134,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.10145898473639992,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.09279830438922758,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.08730941613061806,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.08259193746853949,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.08898468461137955,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.09178114951610934,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.08274808683631271,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.006180108245531936,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.0034515291723541813,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.010984484415784831,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.013772457400412953,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": -0.0009728013627259434,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": -0.08853255624027118,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": -0.09021057172047796,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": -0.08278903331005806,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": -0.08013861606703256,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": -0.09537621753580669,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.03308211997921661,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.03322448356037452,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.03919738269195968,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.04200876066309282,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.029504375516783976,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.09695405255985014,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.08931971682273686,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.0977134416464905,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.09912415760832939,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.08966728937652962,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.01111406430029176,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.006034713034829,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.015442660483186156,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.019321805730634172,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.0030913088904822934,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.09475653815766356,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.09009740587853259,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.09693298941753617,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.09874323230101538,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.09076323027924729,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.013751306940312891,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.013466955295638468,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.01855917246507159,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.023149404348354635,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.009697389905886877,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": -0.01515558954782009,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": -0.017014131307501387,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": -0.010008899700105956,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": -0.006177254744872523,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": -0.022065298675341124,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.09568198506176227,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.09332159709008009,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.1008733963972134,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.10145898473639992,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.09279830438922758,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.08730941613061806,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.08259193746853949,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.08898468461137955,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.09178114951610934,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.08274808683631271,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.006180108245531936,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.0034515291723541813,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.010984484415784831,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.013772457400412953,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": -0.0009728013627259434,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": -0.08853255624027118,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": -0.09021057172047796,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": -0.08278903331005806,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": -0.08013861606703256,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": -0.09537621753580669,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.03308211997921661,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.03322448356037452,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.03919738269195968,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.04200876066309282,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.029504375516783976,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.09695405255985014,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.08931971682273686,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.0977134416464905,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.09912415760832939,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.08966728937652962,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.01111406430029176,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.006034713034829,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.015442660483186156,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.019321805730634172,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.0030913088904822934,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.09475653815766356,
+            "comparators": {
+              "A1": 0.21817229269596075,
+              "A3": 0.24150355307421587,
+              "ridge": 0.21651502759984495
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.09009740587853259,
+            "comparators": {
+              "A1": 0.21781186762286653,
+              "A3": 0.24531025758448582,
+              "ridge": 0.21550320094170192
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.09693298941753617,
+            "comparators": {
+              "A1": 0.2138029383002505,
+              "A3": 0.23537118573413784,
+              "ridge": 0.2120136074010229
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.09874323230101538,
+            "comparators": {
+              "A1": 0.21377154344950602,
+              "A3": 0.23566415387653422,
+              "ridge": 0.2120708217210523
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.09076323027924729,
+            "comparators": {
+              "A1": 0.2226580791026449,
+              "A3": 0.25150045463465975,
+              "ridge": 0.22035602693721745
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "GEARS",
+      "environment": "RPE1",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.37017866171776115,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.3712230451908233,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.36502195270846405,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.3794935151487426,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.3696418970205901,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.36848302297685726,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.3698470635153467,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.3647687998944946,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.37885684233882566,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.3699906842345936,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.35825303977438816,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.36199032560032784,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.3581120965441361,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.3704366468665939,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.3605074923984116,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.37711933364969347,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.3757012361401938,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.3722874764203093,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.383431890769535,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.3740258186925571,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.3611137915942426,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.3649138525553322,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.35888711359498504,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.37282350489685284,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.3644701139441631,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.36817018713538774,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.3689169922952826,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.36485742986009534,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.3775239638243681,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.3679513270966517,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.3683583133038128,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.3699929857577293,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.3646099787706044,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.37805345993055334,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.3688016780402604,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.3593338816854501,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.3613584373600387,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.3557640615958432,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.37032641144086065,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.3577217848105026,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.3680695603152008,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.36891326398969015,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.3639048314580198,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.37646680220688805,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.36656608843881683,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.36494725027091235,
+            "comparators": {
+              "A1": 0.3965244960950393,
+              "A3": 0.4901903266369447,
+              "ridge": 0.4017651583755388
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.36593427539458606,
+            "comparators": {
+              "A1": 0.3964489109047843,
+              "A3": 0.5409448149711085,
+              "ridge": 0.4004240571010864
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.3602351178531922,
+            "comparators": {
+              "A1": 0.390242132952905,
+              "A3": 0.48484490322046614,
+              "ridge": 0.3966276129442337
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.37382367471269123,
+            "comparators": {
+              "A1": 0.403007741055294,
+              "A3": 0.5741405127057232,
+              "ridge": 0.4094546445887106
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.36186547009027337,
+            "comparators": {
+              "A1": 0.39139249216856997,
+              "A3": 0.5622232869947275,
+              "ridge": 0.39714909323438735
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.36545189422401125,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.36871607238953447,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.3600244702657261,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.37711037412561277,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.36771892261150674,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.36377163542633556,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.36735257127347276,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.3597736136224049,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.37647947612576316,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.36806454622266216,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.3536344411871541,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.35956709628738825,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.3531772885337277,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.36813565430860834,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.35866736973193303,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.3723296122155179,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.37315364482689267,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.36722409353574054,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.38101302751855226,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.37206308082159645,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.35646924514469697,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.36246410599110007,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.35394527595146236,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.3705008628329239,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.3625940491321449,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.36346163709816737,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.3664309360735453,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.3598614396880908,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.3751586872123438,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.3660436866551325,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.36364805690678814,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.3674971699581013,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.35961623305292634,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.3756833806327586,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.36688632466501225,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.35470547954346726,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.3589409394597095,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.35085055095458023,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.3680264187506822,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.3559069293330301,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.3633619229929029,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.3664272415847836,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.3589174816343334,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.3741111143623692,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.3646710125202711,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.3602679332211248,
+            "comparators": {
+              "A1": 0.39223207693186546,
+              "A3": 0.48695375597232377,
+              "ridge": 0.3974849543141733
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.36347527329439694,
+            "comparators": {
+              "A1": 0.392188305866409,
+              "A3": 0.5393752274887179,
+              "ridge": 0.396156144448198
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.3552810534136767,
+            "comparators": {
+              "A1": 0.38594787437625566,
+              "A3": 0.48113521098419737,
+              "ridge": 0.39234521224392516
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.371491960813698,
+            "comparators": {
+              "A1": 0.3987724589931019,
+              "A3": 0.5734263681831682,
+              "ridge": 0.4052055961688445
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.3600130301658188,
+            "comparators": {
+              "A1": 0.38715843826733115,
+              "A3": 0.560817254131065,
+              "ridge": 0.39289715187080776
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "STATE",
+      "environment": "RPE1",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.19560471186237657,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.1968790084905446,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.1948062285770981,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.19729930067949583,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.19733195963267594,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.21695684618689148,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.21532971700376727,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.21365011768084335,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.2139484573694709,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.21374300462458806,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.18711372554588873,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.1885965319772433,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.1865192000517529,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.18850406971574776,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.19000253284720714,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.19524028538177898,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.19430382451641745,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.1945287759237127,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.19223405013948222,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.19228988971562147,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.22309689920290676,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.22265794150148907,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.22082807554643635,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.2221788256812757,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.2221757928304704,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.1524836484984047,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.15595856554115253,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.15526379430102077,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.1575964344292288,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.1584882274560743,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.16271154424908846,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.16511115556573908,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.16452305970960626,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.16676198337951773,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.16635560887848758,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.20855081690704716,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.208560664702908,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.20809966847548508,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.20860649210070792,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.20927317724838418,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.2329818355515168,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.23286315757266754,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.23153840937657527,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.2330816045921748,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.23304534427128787,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.17257957192601853,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.174999362615103,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.17487841248192884,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.17527311005332277,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.17629292905106148,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.19560471186237657,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.1968790084905446,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.1948062285770981,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.19729930067949583,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.19733195963267594,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": 0.21695684618689148,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": 0.21532971700376727,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": 0.21365011768084335,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": 0.2139484573694709,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": 0.21374300462458806,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.18711372554588873,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.1885965319772433,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.1865192000517529,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.18850406971574776,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.19000253284720714,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": 0.19524028538177898,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.19430382451641745,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.1945287759237127,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.19223405013948222,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.19228988971562147,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": 0.22309689920290676,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": 0.22265794150148907,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": 0.22082807554643635,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": 0.2221788256812757,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": 0.2221757928304704,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.1524836484984047,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.15595856554115253,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.15526379430102077,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.1575964344292288,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.1584882274560743,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": 0.16271154424908846,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": 0.16511115556573908,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": 0.16452305970960626,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": 0.16676198337951773,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": 0.16635560887848758,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": 0.20855081690704716,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": 0.208560664702908,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": 0.20809966847548508,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": 0.20860649210070792,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": 0.20927317724838418,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": 0.2329818355515168,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": 0.23286315757266754,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": 0.23153840937657527,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": 0.2330816045921748,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": 0.23304534427128787,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": 0.17257957192601853,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": 0.174999362615103,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": 0.17487841248192884,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": 0.17527311005332277,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": 0.17629292905106148,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "CPA",
+      "environment": "RPE1",
+      "arms": {
+        "primary": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.04625539505090093,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.06451376268560682,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.0691719126518617,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.07187102336326058,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.07496397659000865,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": -0.20791808362201014,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": -0.19151070867144848,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": -0.18337317851810328,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": -0.1842644232592707,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": -0.1818291874589575,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.004471848994450054,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.025282098614472705,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.027441679413124694,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.033588969296211184,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.03503201952402741,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": -0.0025633736868013795,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.015288653097288994,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.01883621259806346,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.02118729992339042,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.023309322908126148,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": -0.09039839163175001,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": -0.0717318589276014,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": -0.06599025397745639,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": -0.064012193893881,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": -0.060592041157697646,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.009838281915817974,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.026131579473421703,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.03090141545484034,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.03119626275833353,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.03536973637340065,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": -0.0693439793321491,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": -0.04823883325403594,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": -0.04181132353392397,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": -0.04018915309394524,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": -0.03706250103257971,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": -0.12690728887699623,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": -0.11112918065305624,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": -0.10438285305125578,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": -0.10494037435571751,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": -0.1018810596977644,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": -0.14096179798473962,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": -0.12343592942457977,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": -0.11769630819399743,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": -0.11711205577481261,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": -0.11428224802239811,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": -0.13265899618596078,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": -0.11565637492166483,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": -0.10666490339006443,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": -0.1081098305606503,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": -0.10541205651048684,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          }
+        ],
+        "robust": [
+          {
+            "partition_seed": 0,
+            "prediction_seed": 1,
+            "model_macro": 0.04625539505090093,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 1,
+            "model_macro": 0.06451376268560682,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 1,
+            "model_macro": 0.0691719126518617,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 1,
+            "model_macro": 0.07187102336326058,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 1,
+            "model_macro": 0.07496397659000865,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 2,
+            "model_macro": -0.20791808362201014,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 2,
+            "model_macro": -0.19151070867144848,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 2,
+            "model_macro": -0.18337317851810328,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 2,
+            "model_macro": -0.1842644232592707,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 2,
+            "model_macro": -0.1818291874589575,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 3,
+            "model_macro": 0.004471848994450054,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 3,
+            "model_macro": 0.025282098614472705,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 3,
+            "model_macro": 0.027441679413124694,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 3,
+            "model_macro": 0.033588969296211184,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 3,
+            "model_macro": 0.03503201952402741,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 4,
+            "model_macro": -0.0025633736868013795,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 4,
+            "model_macro": 0.015288653097288994,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 4,
+            "model_macro": 0.01883621259806346,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 4,
+            "model_macro": 0.02118729992339042,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 4,
+            "model_macro": 0.023309322908126148,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 5,
+            "model_macro": -0.09039839163175001,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 5,
+            "model_macro": -0.0717318589276014,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 5,
+            "model_macro": -0.06599025397745639,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 5,
+            "model_macro": -0.064012193893881,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 5,
+            "model_macro": -0.060592041157697646,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 6,
+            "model_macro": 0.009838281915817974,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 6,
+            "model_macro": 0.026131579473421703,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 6,
+            "model_macro": 0.03090141545484034,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 6,
+            "model_macro": 0.03119626275833353,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 6,
+            "model_macro": 0.03536973637340065,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 7,
+            "model_macro": -0.0693439793321491,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 7,
+            "model_macro": -0.04823883325403594,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 7,
+            "model_macro": -0.04181132353392397,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 7,
+            "model_macro": -0.04018915309394524,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 7,
+            "model_macro": -0.03706250103257971,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 8,
+            "model_macro": -0.12690728887699623,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 8,
+            "model_macro": -0.11112918065305624,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 8,
+            "model_macro": -0.10438285305125578,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 8,
+            "model_macro": -0.10494037435571751,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 8,
+            "model_macro": -0.1018810596977644,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 9,
+            "model_macro": -0.14096179798473962,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 9,
+            "model_macro": -0.12343592942457977,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 9,
+            "model_macro": -0.11769630819399743,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 9,
+            "model_macro": -0.11711205577481261,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 9,
+            "model_macro": -0.11428224802239811,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          },
+          {
+            "partition_seed": 0,
+            "prediction_seed": 10,
+            "model_macro": -0.13265899618596078,
+            "comparators": {
+              "A1": 0.39355722361302026,
+              "A3": 0.4097101843984589,
+              "ridge": 0.3968333774149282
+            }
+          },
+          {
+            "partition_seed": 1,
+            "prediction_seed": 10,
+            "model_macro": -0.11565637492166483,
+            "comparators": {
+              "A1": 0.38751759288176757,
+              "A3": 0.4007057137689115,
+              "ridge": 0.38980871946121426
+            }
+          },
+          {
+            "partition_seed": 2,
+            "prediction_seed": 10,
+            "model_macro": -0.10666490339006443,
+            "comparators": {
+              "A1": 0.3835811010235718,
+              "A3": 0.3947109409784543,
+              "ridge": 0.3860115785183296
+            }
+          },
+          {
+            "partition_seed": 3,
+            "prediction_seed": 10,
+            "model_macro": -0.1081098305606503,
+            "comparators": {
+              "A1": 0.3840929935359243,
+              "A3": 0.3972851126969218,
+              "ridge": 0.38642882831890224
+            }
+          },
+          {
+            "partition_seed": 4,
+            "prediction_seed": 10,
+            "model_macro": -0.10541205651048684,
+            "comparators": {
+              "A1": 0.3835447819972853,
+              "A3": 0.39683354275673066,
+              "ridge": 0.3858379967107809
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
