@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.250 --> 00:00:19.561
-Can the exact same thirty virtual cell training runs be both supported and refuted? On Replogle K562 raw counts, thirty linear gene-embedding runs clear the margin against a weak selector thirty out of thirty times, yet zero out of thirty times against a fixed pseudobulk baseline.
+00:00:00.400 --> 00:00:26.256
+Here is a puzzle that surprised us. Take the exact same thirty virtual cell training runs, on Replogle K562 raw counts. Test them against a weak training-only selector, and every single run passes, thirty out of thirty. Now swap the judge to a simple fixed pseudobulk baseline. Suddenly, zero out of thirty pass. Same model, same cells, completely opposite verdicts.
 
 2
-00:00:20.111 --> 00:00:39.265
-FalsifyVC resolves this ambiguity by indexing every reliability verdict by comparator authority: A1 picks a fixed baseline from training data only, A2 fits a cross-fit per-target selector on training data only, and A3 forms a non-deployable oracle envelope using held-out truth.
+00:00:27.206 --> 00:00:54.838
+That is why we built FalsifyVC. Instead of asking whether a model improves in the abstract, it indexes every verdict by comparator authority: what information the judge can see, and which rule it uses. A1 picks one fixed baseline before test time. A2 learns a cross-fit selector from training data only. And A3 cheats a little, peeking at held-out truth to form an oracle envelope, useful strictly as a diagnostic ceiling.
 
 3
-00:00:39.815 --> 00:01:01.782
-Instead of judging average scores, FalsifyVC counts complete training runs exceeding a registered margin delta using exact one-sided binomial tests. Zero-success refutations do not depend on the zero point seven five convention: they hold down to zero point three five five at ten runs and zero point one three six at thirty.
+00:00:55.788 --> 00:01:25.460
+Rather than trusting one average score, FalsifyVC counts complete training runs that clear a registered margin delta, like tiny glass flasks leaping over a hurdle. Then it runs an exact one-sided binomial test. Notice something neat here: when zero runs clear the bar, refutation does not even depend on the zero point seven five convention. It holds all the way down to zero point three five five at ten runs, and zero point one three six at thirty.
 
 4
-00:01:02.332 --> 00:01:30.278
-Across screens and authorities, GEARS clears the margin in zero of twelve fresh Replogle splits and zero of thirty Adamson splits. STATE with gene features is refuted at four thousand and forty thousand steps. Full scGPT is refuted on Adamson, DeSCOPE is inconclusive on K562 covered targets and refuted when filled, while a Norman positive control reaches thirty of thirty support until an additive baseline is registered.
+00:01:26.410 --> 00:02:03.690
+So what happened across four real screens? GEARS cleared the margin in zero of twelve fresh Replogle splits, and zero of thirty Adamson splits. STATE with gene features was refuted at both four thousand and forty thousand steps. Full scGPT hit zero of twelve on Adamson. DeSCOPE looked mixed on K562, with nine of twelve covered yet only three of twelve when missing targets were filled, and hit zero of twelve on RPE1. Meanwhile, our Norman positive control passed thirty out of thirty times, until we added an additive baseline, and support dropped to one of thirty.
 
 5
-00:01:30.828 --> 00:01:48.873
-The takeaway is simple: report every claimed virtual cell advantage alongside its comparator's information access, selection rule, and training-side strength. Explore the interactive verdicts, code, and paper at gxcaesar dot github dot io slash FalsifyVC.
+00:02:04.640 --> 00:02:23.944
+The takeaway is simple. Whenever you report a virtual cell gain, tell readers who the comparator was, what data it could see, and how strong it really is. Explore the live verdict explorer, read the paper, and grab the code at gxcaesar dot github dot io slash FalsifyVC. Thanks for watching!
